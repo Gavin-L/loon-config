@@ -13,6 +13,13 @@ DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN,geminiweb-pa.clients6.google.com
+# iOS Gemini App uses additional Google API endpoints (confirmed from Loon logs);
+# keep exact-host matching to preserve other Google services under Google-US.
+# webchannel-robinfrontend-pa is also reported in MetaCubeX/meta-rules-dat issue #170.
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,webchannel-robinfrontend-pa.googleapis.com
+DOMAIN,growth-pa.googleapis.com
+DOMAIN,notifications-pa.googleapis.com
 DOMAIN,aistudio.google.com
 DOMAIN,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,grok.com

@@ -1,7 +1,6 @@
-# Loon simple regional bundle: Loon-Region-HK
-# Built from individually maintained Gavin-L/loon-config lists; keep original source lists for CordC/Clash Verge.
-# Entries contain only two fields. Loon binds policy in [Remote Rule].
-# Date: 2026-12-01
+# Loon simplified HK region rules.
+# This is a snapshot of the former individual region lists; edit this file to maintain Loon-Simple.conf.
+# Assigned policy is in [Remote Rule].
 DOMAIN,youtubei.googleapis.com
 DOMAIN,youtube.googleapis.com
 DOMAIN,yt3.ggpht.com

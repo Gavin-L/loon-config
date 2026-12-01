@@ -1,0 +1,23 @@
+# Loon simple regional bundle: SG
+# Kept separate for optional simple profile. Policy is bound in [Remote Rule].
+# Existing regional sources remain for Windows scripts.
+# Created 2026-12-01.
+DOMAIN-SUFFIX,tiktok.com
+DOMAIN-SUFFIX,tiktokcdn.com
+DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-SUFFIX,tiktokv.us
+DOMAIN-SUFFIX,tiktokd.net
+DOMAIN-SUFFIX,tiktokd.org
+DOMAIN-SUFFIX,tiktokmusic.app
+DOMAIN-SUFFIX,tik-tokapi.com
+DOMAIN-SUFFIX,musical.ly
+DOMAIN-SUFFIX,muscdn.com
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,byteintlapi.com
+DOMAIN-SUFFIX,ibytedtos.com
+DOMAIN-SUFFIX,ibyteimg.com
+DOMAIN-SUFFIX,ttwebview.com
+DOMAIN,lf16-effectcdn.byteeffecttos-g.com
+DOMAIN,p16-tiktokcdn-com.akamaized.net
+DOMAIN-KEYWORD,tiktok

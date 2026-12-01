@@ -1,0 +1,14 @@
+# Loon simple regional bundle: DIRECT
+# Kept separate for optional simple profile. Policy is bound in [Remote Rule].
+# Existing regional sources remain for Windows scripts.
+# Created 2026-12-01.
+DOMAIN-SUFFIX,interactivebrokers.com
+DOMAIN-SUFFIX,ibkr.com
+DOMAIN-SUFFIX,ibkr.cn
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,itunes.com
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple-cloudkit.com
